@@ -1,0 +1,28 @@
+{
+  "name": "tormenta-rpg-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot de Discord para mesas de Tormenta RPG com fichas, rolagens, combate e persistencia local.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "register": "node src/index.js --register-commands",
+    "check": "node --check src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "rpg",
+    "tormenta",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
